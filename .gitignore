@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# data and outputs
+data/
+raw_data/
+plot_jobs/
+import/
+export/
+reports/
+tests_smoke/
+*.odb
+*.lck
+*.sim
+*.dat
+*.msg
+*.sta
+*.prt
+*.com
+
+# generated figure outputs
+*.png
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# private/project files
+paper_rolling/
+thesis/
+dissertation/
